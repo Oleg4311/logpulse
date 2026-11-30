@@ -73,7 +73,7 @@ GitHub Actions: `ci.yml` (vet и тесты на Linux/Windows/macOS), `pages.ym
 
 ## Лицензия
 
-MIT · Сделано с помощью Claude
+MIT
 
 ## English
 
